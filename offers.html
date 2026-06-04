@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="offers">العروض | موسيقاتي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo" data-key="title">موسيقاتي</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">الرئيسية</a></li>
+                <li><a href="store.html" data-key="store">المتجر</a></li>
+                <li><a href="gifts.html" data-key="gifts">الهدايا</a></li>
+                <li><a href="offers.html" data-key="offers">العروض</a></li>
+                <li><a href="about.html" data-key="about">من نحن</a></li>
+                <li><a href="contact.html" data-key="contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="controls">
+            <button class="btn" onclick="toggleCart()" data-key="cart">السلة</button>
+            <button class="btn" onclick="toggleTheme()" data-key="dark">وضع داكن</button>
+            <button class="btn btn-primary" onclick="toggleLang()" data-key="lang">English</button>
+        </div>
+    </header>
+
+    <div id="cart-container" class="cart-container">
+        <h3 data-key="cart">السلة</h3>
+        <ul id="cart-items"></ul>
+        <div id="cart-total" class="cart-total"></div>
+        <button class="btn btn-primary" style="width: 100%;" onclick="checkout()" data-key="checkout">إتمام الشراء</button>
+    </div>
+
+    <main>
+        <h1 class="section-title" data-key="offers">عروض حصرية</h1>
+        <div class="product-grid">
+            <div class="product-card">
+                <div style="position: absolute; background: red; color: white; padding: 0.5rem 1rem; font-weight: bold; border-radius: 0 0 10px 0;">خصم 20%</div>
+                <img src="images/guitar.jpg" alt="Offer" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-name">باقة العزف الأولى (جيتار + ملحقات)</h3>
+                    <p class="product-price">110 JD <span style="text-decoration: line-through; font-size: 0.9rem; opacity: 0.6;">140 JD</span></p>
+                    <button class="btn btn-primary" onclick="addToCart('باقة العزف الأولى', 110)" data-key="addToCart">إضافة للسلة</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo" data-key="title">موسيقاتي</div>
+        <p style="opacity: 0.6;">&copy; 2026 MOSIQATI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

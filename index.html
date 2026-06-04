@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="title">موسيقاتي | عالم الآلات الموسيقية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo" data-key="title">موسيقاتي</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">الرئيسية</a></li>
+                <li><a href="store.html" data-key="store">المتجر</a></li>
+                <li><a href="gifts.html" data-key="gifts">الهدايا</a></li>
+                <li><a href="offers.html" data-key="offers">العروض</a></li>
+                <li><a href="about.html" data-key="about">من نحن</a></li>
+                <li><a href="contact.html" data-key="contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="controls">
+            <button class="btn" onclick="toggleCart()" data-key="cart">السلة</button>
+            <button class="btn" onclick="toggleTheme()" id="theme-btn" data-key="dark">وضع داكن</button>
+            <button class="btn btn-primary" onclick="toggleLang()" data-key="lang">English</button>
+        </div>
+    </header>
+
+    <div id="cart-container" class="cart-container">
+        <h3 data-key="cart" style="margin-bottom: 1rem; border-bottom: 2px solid var(--accent-color); padding-bottom: 0.5rem;">السلة</h3>
+        <ul id="cart-items" style="list-style: none;"></ul>
+        <div id="cart-total" class="cart-total"></div>
+        <button class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;" onclick="checkout()" data-key="checkout">إتمام الشراء</button>
+    </div>
+
+    <div class="hero">
+        <h1 data-key="title">موسيقاتي</h1>
+        <p style="font-size: 1.5rem; max-width: 800px; margin: 0 auto 2rem;" data-key="aboutText">نحن نؤمن بأن الموسيقى هي لغة الروح. اكتشف مجموعتنا الفاخرة من الآلات الموسيقية المصممة بعناية لتناسب ذوقك الرفيع.</p>
+        <a href="store.html" class="btn btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem;" data-key="store">ابدأ التسوق الآن</a>
+    </div>
+
+    <main>
+        <section>
+            <h2 class="section-title" data-key="maintenance">خدمة الصيانة الاحترافية</h2>
+            <div style="display: flex; align-items: center; gap: 3rem; background: var(--secondary-color); padding: 3rem; border-radius: 15px;">
+                <div style="flex: 1;">
+                    <p style="font-size: 1.2rem; margin-bottom: 1.5rem;" data-key="maintenanceDesc">فريقنا من الخبراء جاهز لتقديم أفضل خدمات الصيانة لآلاتك الموسيقية، من الدوزان وحتى الإصلاحات الهيكلية الدقيقة، لضمان استمرار إبداعك بأفضل جودة صوت ممكنة.</p>
+                    <a href="contact.html" class="btn" data-key="contact">احجز موعد صيانة</a>
+                </div>
+                <div style="flex: 1;">
+                    <img src="images/hero_bg.jpg" alt="Maintenance" style="width: 100%; border-radius: 10px; box-shadow: var(--shadow);">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo" data-key="title">موسيقاتي</div>
+        <p class="footer-info" data-key="aboutText">الرائد في بيع وصيانة الآلات الموسيقية في الأردن. الجودة هي عنواننا.</p>
+        <div style="margin-bottom: 2rem;">
+            <p data-key="phone" style="margin-bottom: 0.5rem;">الهاتف: 0778623538</p>
+            <p data-key="email">الإيميل: ibrahembaniyounis@gmail.com</p>
+        </div>
+        <p style="opacity: 0.6;">&copy; 2026 MOSIQATI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

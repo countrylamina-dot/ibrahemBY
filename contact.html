@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="contact">تواصل معنا | موسيقاتي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo" data-key="title">موسيقاتي</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">الرئيسية</a></li>
+                <li><a href="store.html" data-key="store">المتجر</a></li>
+                <li><a href="gifts.html" data-key="gifts">الهدايا</a></li>
+                <li><a href="offers.html" data-key="offers">العروض</a></li>
+                <li><a href="about.html" data-key="about">من نحن</a></li>
+                <li><a href="contact.html" data-key="contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="controls">
+            <button class="btn" onclick="toggleCart()" data-key="cart">السلة</button>
+            <button class="btn" onclick="toggleTheme()" data-key="dark">وضع داكن</button>
+            <button class="btn btn-primary" onclick="toggleLang()" data-key="lang">English</button>
+        </div>
+    </header>
+
+    <div id="cart-container" class="cart-container">
+        <h3 data-key="cart">السلة</h3>
+        <ul id="cart-items"></ul>
+        <div id="cart-total" class="cart-total"></div>
+        <button class="btn btn-primary" style="width: 100%;" onclick="checkout()" data-key="checkout">إتمام الشراء</button>
+    </div>
+
+    <main>
+        <h1 class="section-title" data-key="contact">تواصل معنا</h1>
+        <div class="contact-container">
+            <div class="contact-details">
+                <h3 data-key="title">موسيقاتي</h3>
+                <div class="contact-item">
+                    <strong data-key="phone">الهاتف:</strong> 0778623538
+                </div>
+                <div class="contact-item">
+                    <strong data-key="email">الإيميل:</strong> ibrahembaniyounis@gmail.com
+                </div>
+                <div class="contact-item">
+                    <strong>الموقع:</strong> عمان، الأردن
+                </div>
+                <div style="margin-top: 2rem;">
+                    <h4 data-key="maintenanceTitle">ساعات العمل</h4>
+                    <p>السبت - الخميس: 10:00 صباحاً - 9:00 مساءً</p>
+                </div>
+            </div>
+            <form onsubmit="event.preventDefault(); alert('تم الإرسال بنجاح');">
+                <div class="form-group">
+                    <label for="name" data-key="name">الاسم</label>
+                    <input type="text" id="name" data-key="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email_form">البريد الإلكتروني</label>
+                    <input type="email" id="email_form" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" data-key="message">الرسالة</label>
+                    <textarea id="message" data-key="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;" data-key="send">إرسال الرسالة</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p style="opacity: 0.6;">&copy; 2026 MOSIQATI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

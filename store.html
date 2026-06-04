@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="store">المتجر | موسيقاتي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo" data-key="title">موسيقاتي</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">الرئيسية</a></li>
+                <li><a href="store.html" data-key="store">المتجر</a></li>
+                <li><a href="gifts.html" data-key="gifts">الهدايا</a></li>
+                <li><a href="offers.html" data-key="offers">العروض</a></li>
+                <li><a href="about.html" data-key="about">من نحن</a></li>
+                <li><a href="contact.html" data-key="contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="controls">
+            <button class="btn" onclick="toggleCart()" data-key="cart">السلة</button>
+            <button class="btn" onclick="toggleTheme()" data-key="dark">وضع داكن</button>
+            <button class="btn btn-primary" onclick="toggleLang()" data-key="lang">English</button>
+        </div>
+    </header>
+
+    <div id="cart-container" class="cart-container">
+        <h3 data-key="cart" style="margin-bottom: 1rem; border-bottom: 2px solid var(--accent-color); padding-bottom: 0.5rem;">السلة</h3>
+        <ul id="cart-items" style="list-style: none;"></ul>
+        <div id="cart-total" class="cart-total"></div>
+        <button class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;" onclick="checkout()" data-key="checkout">إتمام الشراء</button>
+    </div>
+
+    <main>
+        <h1 class="section-title" data-key="products">مجموعتنا الفاخرة</h1>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/oud.png" alt="Oud" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-name">عود احترافي ملكي</h3>
+                    <p class="product-price">250 JD</p>
+                    <button class="btn btn-primary" onclick="addToCart('عود احترافي ملكي', 250)" data-key="addToCart">إضافة للسلة</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/guitar.jpg" alt="Guitar" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-name">جيتار كلاسيك فاخر</h3>
+                    <p class="product-price">120 JD</p>
+                    <button class="btn btn-primary" onclick="addToCart('جيتار كلاسيك فاخر', 120)" data-key="addToCart">إضافة للسلة</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/piano.jpg" alt="Piano" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-name">بيانو رقمي احترافي</h3>
+                    <p class="product-price">650 JD</p>
+                    <button class="btn btn-primary" onclick="addToCart('بيانو رقمي احترافي', 650)" data-key="addToCart">إضافة للسلة</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/drums.jpg" alt="Drums" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-name">طقم درمز متكامل</h3>
+                    <p class="product-price">400 JD</p>
+                    <button class="btn btn-primary" onclick="addToCart('طقم درمز متكامل', 400)" data-key="addToCart">إضافة للسلة</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/violin.jpg" alt="Violin" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-name">كمان خشبي كلاسيكي</h3>
+                    <p class="product-price">180 JD</p>
+                    <button class="btn btn-primary" onclick="addToCart('كمان خشبي كلاسيكي', 180)" data-key="addToCart">إضافة للسلة</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo" data-key="title">موسيقاتي</div>
+        <div style="margin-bottom: 2rem;">
+            <p data-key="phone" style="margin-bottom: 0.5rem;">الهاتف: 0778623538</p>
+            <p data-key="email">الإيميل: ibrahembaniyounis@gmail.com</p>
+        </div>
+        <p style="opacity: 0.6;">&copy; 2026 MOSIQATI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="about">من نحن | موسيقاتي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo" data-key="title">موسيقاتي</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">الرئيسية</a></li>
+                <li><a href="store.html" data-key="store">المتجر</a></li>
+                <li><a href="gifts.html" data-key="gifts">الهدايا</a></li>
+                <li><a href="offers.html" data-key="offers">العروض</a></li>
+                <li><a href="about.html" data-key="about">من نحن</a></li>
+                <li><a href="contact.html" data-key="contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="controls">
+            <button class="btn" onclick="toggleCart()" data-key="cart">السلة</button>
+            <button class="btn" onclick="toggleTheme()" data-key="dark">وضع داكن</button>
+            <button class="btn btn-primary" onclick="toggleLang()" data-key="lang">English</button>
+        </div>
+    </header>
+
+    <div id="cart-container" class="cart-container">
+        <h3 data-key="cart">السلة</h3>
+        <ul id="cart-items"></ul>
+        <div id="cart-total" class="cart-total"></div>
+        <button class="btn btn-primary" style="width: 100%;" onclick="checkout()" data-key="checkout">إتمام الشراء</button>
+    </div>
+
+    <main>
+        <h1 class="section-title" data-key="about">قصتنا</h1>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.3rem; margin-bottom: 2rem;" data-key="aboutText">متجر موسيقاتي هو الرائد في بيع الآلات الموسيقية في الأردن، نسعى لتقديم أفضل جودة لعملائنا من خلال اختيار أجود أنواع الخشب والأوتار العالمية.</p>
+            <img src="images/hero_bg.jpg" alt="About Us" style="width: 100%; border-radius: 15px; margin-bottom: 3rem; box-shadow: var(--shadow);">
+            
+            <h2 class="section-title" data-key="maintenanceTitle">التزامنا بالجودة</h2>
+            <p style="font-size: 1.1rem; opacity: 0.8;">نحن لا نبيع الآلات فحسب، بل نقدم الدعم الفني والصيانة المستمرة لضمان بقاء آلتك في أفضل حالاتها. فريقنا يضم موسيقيين محترفين وخبراء صيانة مكرسين لخدمتكم.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo" data-key="title">موسيقاتي</div>
+        <p style="opacity: 0.6;">&copy; 2026 MOSIQATI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
